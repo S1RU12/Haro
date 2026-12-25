@@ -1,0 +1,16 @@
+{
+  "name": "haro-local",
+  "version": "0.2.0",
+  "private": true,
+  "main": "index.js",
+  "scripts": {
+    "android": "expo run:android"
+  },
+  "dependencies": {
+    "expo": "~54.0.0",
+    "react": "19.1.0",
+    "react-native": "0.81.5",
+    "expo-file-system": "~19.0.0",
+    "llama.rn": "0.12.9"
+  }
+}

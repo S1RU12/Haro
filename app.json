@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "HARO Local",
+    "slug": "haro-local",
+    "version": "0.2.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "package": "com.haro.local",
+      "permissions": [
+        "INTERNET"
+      ],
+      "versionCode": 2
+    },
+    "newArchEnabled": true
+  }
+}

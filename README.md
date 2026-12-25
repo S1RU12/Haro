@@ -1,5 +1,8 @@
 # HARO Local v0.2
+Android offline chat with Qwen3 4B GGUF, Expo 54 and llama.rn.
+First launch requires Wi-Fi and at least 3.5 GB free storage. Chat history is stored locally without encryption. The model is downloaded separately. Inference is intended to be offline. Builds and device behavior are not yet verified.
 
-Android offline chat app using a local GGUF model. First launch downloads the model; inference runs on-device. APK builds are provided by GitHub Actions. The model and native runtime are not included in this repository.
+## APK
+Open Actions > HARO Android APK > Run workflow. After a successful run, download and unzip the APK artifact. The APK uses test signing.
 
-아직 APK 빌드 및 실제 기기 동작은 검증되지 않았습니다.
+Model: https://huggingface.co/Redshir4t/Huihui-Qwen3-4B-Instruct-2507-abliterated-Q4_K_M-GGUF
