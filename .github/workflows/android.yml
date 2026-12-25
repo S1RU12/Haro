@@ -18,7 +18,10 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
-      - run: sdkmanager 'platforms;android-36' 'build-tools;36.0.0'
+      - uses: android-actions/setup-android@v3
+        with:
+          packages: 'platform-tools platforms;android-36 build-tools;36.0.0'
+      - run: sdkmanager --list_installed
       - run: npm install
       - run: npx expo prebuild --platform android --no-install
       - name: Assemble Android APK
